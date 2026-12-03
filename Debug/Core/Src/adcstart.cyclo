@@ -1,0 +1,2 @@
+../Core/Src/adcstart.c:12:6:ADC_init	4
+../Core/Src/adcstart.c:52:10:ADC_value	2
